@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "sdk": "WindMillSDK",
+  "version": "5.10.0-rc.1",
+  "files": [
+    ".gitignore",
+    "Package.swift",
+    "README.md",
+    "Sources/WindMillSDKPackage/Dependencies.swift",
+    "Sources/WindMillSDKPackage/PrivacyInfo.xcprivacy"
+  ]
+}
