@@ -1,0 +1,25 @@
+{
+  "status": "internal_qa",
+  "sdk_version": "5.11.0",
+  "source_archive_sha256": "3a7d06f3ddd757b104817e404e9b7fe3bc4833a69883c09e25c732cc1440b4c6",
+  "source_git_commit": "b2a61580aec14fcaebd76e90d35c8303fca209c0",
+  "ptg_version": "3.0.27",
+  "artifacts": {
+    "WindMillSDK": {
+      "url": "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindMillSDK.xcframework.zip",
+      "sha256": "49453bcbb67092c20195e4a08d6d8fe41805244586ce14534f8109934bbb122a"
+    },
+    "WindFoundation": {
+      "url": "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindFoundation.xcframework.zip",
+      "sha256": "1c2492b505f3a80dc7edb786def42eecdb26cc357c21dcacc2d1e150dbe00934"
+    },
+    "WindSDK": {
+      "url": "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindSDK.xcframework.zip",
+      "sha256": "31ec94d0db7277e90c7fb2c7c5c8bf6a33499d91bdc50ce1a3dab54814f7e3b8"
+    },
+    "WindMillPTGAdapter": {
+      "url": "https://sdkres.sigmob.cn/ToBid/ios/spm/qa/5.11.0-rc.1/3a7d06f3ddd757b1/WindMillPTGAdapter.xcframework.zip",
+      "sha256": "74a317b9f154fcc0493bdf795a89db4c464d39765200751475cfaf8129169e49"
+    }
+  }
+}
