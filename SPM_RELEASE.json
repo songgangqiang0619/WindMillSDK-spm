@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/37e9575d3d03586d9a4870bebfc5537ea025f73e25fdc055743c1db53896925c/WindMillSDK.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/product/sha256/37eba095b3337a48580d82449080146451f49202354d3850790d49182a9a474a/WindMillSDK.xcframework.zip",
     "filename": "WindMillSDK.xcframework.zip",
     "files": {
-      "Package.swift": "69338442d0bc8945df44295bf9586d29740613f10f164116d8c827105da729b9",
+      "Package.swift": "f3b5fa790389812a2fda65f32c2b6ce0b7564c773c970693d5f9f04666539792",
       "Sources/ToBidCoreSupport/Support.swift": "fa363863833924292247266d9b962c704701dec6b41f12713f1e4769f8fbe81b"
     },
     "product": "ToBidSDK",
     "repo": "WindMillSDK-spm",
-    "sha256": "37e9575d3d03586d9a4870bebfc5537ea025f73e25fdc055743c1db53896925c",
-    "tag": "5.12.0",
+    "sha256": "37eba095b3337a48580d82449080146451f49202354d3850790d49182a9a474a",
+    "tag": "5.12.1",
     "url": "https://github.com/songgangqiang0619/WindMillSDK-spm.git"
   },
-  "plan_sha256": "49812a347a07c13b3666274544f043f71430ee5cf051b43ef9ec18905ffe6c5d",
+  "plan_sha256": "e9837251d0754b6a44f6fbfa737411885ce48e9f561a953cac7725245864c10e",
   "sdk_version": "5.12.0",
-  "source_commit": "8e07d620bec9418ea837bc7082a3f15e014fb9f6",
+  "source_commit": "da1ab55ef232822000058725bc298691c8d9b9b1",
   "status": "product"
 }
