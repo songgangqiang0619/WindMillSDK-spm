@@ -1,4 +1,4 @@
-# WindMillSDK-spm
+# WindMillSDK
 
 Production tag `5.12.1` · Product `ToBidSDK`.
 
